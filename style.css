@@ -1,11 +1,19 @@
 html {
-  display: flex;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
   margin: 0;
   padding: 0;
+  min-height: 100vh;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto; 
   max-height: 2058px;
   max-width: 1024px;
-  font-family: 'Poppins', sans-serif;
-  justify-content: center;
 }
 
 nav {
@@ -25,8 +33,29 @@ a {
 }
 
 .intro {
+  display: flex;
+  flex-direction: column;
   background-color: #137160;
   color: white;
+  padding: 1rem;
+  width: 100%;
+  height: 480px;
+}
+
+.intro > .container:first-child {
+  flex: 1;
+  justify-content: center;
+}
+
+.intro > .container:last-child {
+  justify-content: flex-end;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  max-width: 960px;
+  margin: 0 auto;
 }
 
 .title {
@@ -35,4 +64,64 @@ a {
 
 .bold {
   font-weight: 700;
+}
+
+.key-concept {
+  background-color: #FAFAFA;
+  margin-top: 3rem;
+  width: 100%;
+  height: auto;
+}
+
+.langages {
+  background-color: #FAFAFA;
+}
+
+.tools {
+  background-color: #FAFAFA;
+}
+
+.frame {
+  background-color: #FFFFFF;
+}
+
+h1 {
+font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+
+h2 {
+font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 25px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+h3 {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 17px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+}
+
+h4 {
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+
 }
